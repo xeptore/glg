@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM docker.io/library/ruby:4@sha256:4de17567bc750e8a509fd2181e5c5eda3137bbb635b046943277c90271e4ec1c
+FROM docker.io/library/ruby:4@sha256:809c24829068d905f8bddfeea730e76f6ca8b5f676df13369657c43f72875661
 WORKDIR /license-generator
 
 RUN <<eot bash
